@@ -1,46 +1,39 @@
-# Compilación, herramientas y distribución
-.tools/
-bin/
-obj/
-dist/
-.vs/
-*.user
-*.suo
-*.pdb
-*.exe
-*.dll
-*.zip
-*.7z
-*.lnk
-/MPV/
-/Licencias/
+# El repositorio está dentro de la instalación portátil.
+# Solo se publica código. Quedan fuera Datos, MPV, licencias generadas,
+# ejecutables, archivos multimedia y cualquier copia local.
+/*
+!/.gitignore
+!/README.md
+!/Codigo/
 
-# Datos locales regenerables. Se conservan colección, progreso y portadas.
-/Datos/sesion.lock
-/Datos/cache/
-/Datos/capturas/
-/Datos/mpv/
-/Datos/*.bak
-/Datos/*.corrupto
-/Datos/*.tmp
-/Datos/*.nuevo*
-*.log
-Thumbs.db
-Desktop.ini
-.DS_Store
+# Dentro del proyecto solo se admiten fuentes, scripts y documentación.
+/Codigo/**
+!/Codigo/**/
+!/Codigo/**/*.cs
+!/Codigo/**/*.csproj
+!/Codigo/**/*.xaml
+!/Codigo/**/*.lua
+!/Codigo/**/*.ps1
+!/Codigo/**/*.md
+!/Codigo/App/Marca.png
+!/Codigo/App/SeriesManager.ico
 
-# Vídeos locales
-*.avi
-*.mkv
-*.mp4
-*.m4v
-*.webm
-*.mov
-*.wmv
-*.mpg
-*.mpeg
-*.flv
-*.ts
-*.m2ts
-*.ogm
-*.divx
+# Excluir también los fuentes generados por el compilador.
+**/.tools/
+**/.vs/
+**/.idea/
+**/bin/
+**/obj/
+**/dist/
+**/Datos/
+**/MPV/
+**/Licencias/
+**/TestResults/
+**/packages/
+**/node_modules/
+**/.env*
+**/secrets.*
+**/*.user
+**/*.bak
+**/*.tmp
+**/*.log
