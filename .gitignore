@@ -1,0 +1,10 @@
+# Bloqueo de sesión
+**/Datos/sesion.lock
+
+# Archivos de compilación
+**/bin/
+**/obj/
+.vs/
+
+# Herramientas descargadas
+.tools/
