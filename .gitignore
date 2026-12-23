@@ -1,10 +1,46 @@
-# Bloqueo de sesión
-**/Datos/sesion.lock
-
-# Archivos de compilación
-**/bin/
-**/obj/
-.vs/
-
-# Herramientas descargadas
+# Compilación, herramientas y distribución
 .tools/
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.zip
+*.7z
+*.lnk
+/MPV/
+/Licencias/
+
+# Datos locales regenerables. Se conservan colección, progreso y portadas.
+/Datos/sesion.lock
+/Datos/cache/
+/Datos/capturas/
+/Datos/mpv/
+/Datos/*.bak
+/Datos/*.corrupto
+/Datos/*.tmp
+/Datos/*.nuevo*
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Vídeos locales
+*.avi
+*.mkv
+*.mp4
+*.m4v
+*.webm
+*.mov
+*.wmv
+*.mpg
+*.mpeg
+*.flv
+*.ts
+*.m2ts
+*.ogm
+*.divx
